@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="Sree Child Guidance Centre offers child development, speech, occupational and behavioral therapies in Narapally, Boduppal and Bhongir near Hyderabad, Telangana.">
-    <meta name="robots" content="index, follow">
+    <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
     <title>Child Development Narapally | Sree Child Guidance Centre</title>
     <link rel="canonical" href="https://sreecgc.in/index.html">
     <meta property="og:title" content="Child Development Narapally | Sree Child Guidance Centre">
@@ -14,11 +14,42 @@
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
-      "@type": "MedicalClinic",
-      "name": "Sree Child Guidance Centre",
-      "medicalSpecialty": "Child Development",
-      "areaServed": ["Narapally", "Peerzadiguda", "Boduppal", "Bhongir", "Hyderabad"],
-      "url": "https://sreecgc.in/index.html"
+      "@graph": [
+        {
+          "@type": "MedicalClinic",
+          "@id": "https://sreecgc.in/#clinic",
+          "name": "Sree Child Guidance Centre",
+          "url": "https://sreecgc.in/",
+          "medicalSpecialty": "Child Development",
+          "areaServed": ["Narapally", "Peerzadiguda", "Boduppal", "Bhongir"]
+        },
+        {
+          "@type": "WebSite",
+          "@id": "https://sreecgc.in/#website",
+          "url": "https://sreecgc.in/",
+          "publisher": {
+            "@id": "https://sreecgc.in/#clinic"
+          }
+        },
+        {
+          "@type": "BreadcrumbList",
+          "@id": "https://sreecgc.in/index.html#breadcrumb",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Home",
+              "item": "https://sreecgc.in/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Child Development Narapally | Sree Child Guidance Centre",
+              "item": "https://sreecgc.in/index.html"
+            }
+          ]
+        }
+      ]
     }
     </script>
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -1949,7 +1980,7 @@
     <div class="progress-bar" id="progressBar"></div>
 
     <!-- ══ NAVBAR ══ -->
-    <nav class="navbar">
+    <nav class="navbar" data-nosnippet>
         <div class="nav-container">
 
             <a href="#home" class="nav-logo">
