@@ -1939,6 +1939,209 @@
             .logo-title { font-size: 1rem; }
         }
 
+        @media (max-width: 768px) {
+            body {
+                background-attachment: scroll;
+            }
+
+            section {
+                padding: 3.5rem 0;
+            }
+
+            .container {
+                padding: 0 16px;
+            }
+
+            .nav-container {
+                height: 68px;
+                padding: 0 14px;
+            }
+
+            .nav-logo {
+                gap: .55rem;
+                flex: 1;
+                min-width: 0;
+            }
+
+            .nav-logo img {
+                width: 38px;
+                height: 38px;
+                flex-shrink: 0;
+                object-fit: contain;
+            }
+
+            .logo-text-wrap {
+                flex: 1;
+                min-width: 0;
+            }
+
+            .logo-title {
+                font-size: .95rem;
+                line-height: 1.2;
+                white-space: normal;
+            }
+
+            .mobile-toggle {
+                flex: 0 0 auto;
+            }
+
+            .nav-menu {
+                top: 68px;
+                max-height: calc(100vh - 68px);
+                padding-bottom: max(1.5rem, env(safe-area-inset-bottom));
+            }
+
+            .hero {
+                height: auto;
+                min-height: calc(100vh - 68px);
+                min-height: calc(100svh - 68px);
+                justify-content: flex-start;
+                padding: 82px 12px 1rem;
+            }
+
+            .hero-slider-wrapper {
+                height: clamp(420px, calc(100svh - 205px), 580px);
+                border-radius: 20px;
+                box-shadow: 0 12px 34px rgba(31, 41, 55, .18);
+            }
+
+            .hero-slider-wrapper::before,
+            .hero-slider-wrapper::after {
+                display: none;
+            }
+
+            .hero-slide {
+                width: 100%;
+                height: 100%;
+                flex-direction: column;
+                background: #fff;
+                border-radius: 20px;
+            }
+
+            .hero-slide-img {
+                width: 100%;
+                height: 36%;
+                min-height: 150px;
+                flex-shrink: 0;
+                background-position: center 35%;
+            }
+
+            .hero-slide-content {
+                flex: 1;
+                width: 100%;
+                height: auto;
+                padding: 1.35rem 1.25rem 1.5rem;
+                align-items: center;
+                text-align: center;
+                background: linear-gradient(145deg, #1B5E9F, #2E8B9E);
+                text-shadow: none;
+            }
+
+            .hero-slide-icon {
+                font-size: 2rem;
+                margin-bottom: .6rem;
+            }
+
+            .hero-slide-quote {
+                font-size: clamp(1.2rem, 4.5vw, 1.55rem);
+                line-height: 1.45;
+                margin-bottom: .75rem;
+            }
+
+            .hero-slide-desc {
+                font-size: .92rem;
+                line-height: 1.55;
+            }
+
+            .slider-dots {
+                position: relative;
+                bottom: auto;
+                left: auto;
+                transform: none;
+                margin: 1rem auto 0;
+                gap: .7rem;
+            }
+
+            .section-title {
+                display: table;
+                margin-left: auto;
+                margin-right: auto;
+                font-size: 1.65rem;
+                margin-bottom: 2rem;
+            }
+
+            .scroll-animate-left,
+            .scroll-animate-right {
+                transform: translateY(30px);
+            }
+
+            .scroll-animate-left.active,
+            .scroll-animate-right.active {
+                transform: translateY(0);
+            }
+
+            .stats-inner {
+                padding: 3.5rem 0 4.5rem;
+            }
+
+            .stats-since-badge {
+                margin-bottom: 1.75rem;
+            }
+
+            .stats-grid {
+                gap: .75rem;
+            }
+
+            .stat-item {
+                padding: 1.35rem .75rem;
+                border-radius: 18px;
+            }
+
+            .stat-number {
+                font-size: clamp(1.8rem, 7vw, 2.2rem);
+            }
+
+            .stat-plus {
+                font-size: 1.55rem;
+            }
+
+            .stat-label {
+                font-size: .82rem;
+                line-height: 1.35;
+            }
+
+            .stat-sublabel {
+                font-size: .7rem;
+                line-height: 1.4;
+            }
+
+            .service-card,
+            .feature-item,
+            .location-card,
+            .contact-form,
+            .contact-info {
+                border-radius: 16px;
+            }
+
+            .map-container {
+                height: 260px;
+                border-radius: 16px;
+            }
+
+            .sticky-actions {
+                padding: .65rem 1rem max(.65rem, env(safe-area-inset-bottom));
+                gap: .65rem;
+            }
+
+            .sticky-actions .btn {
+                min-height: 48px;
+                padding: .75rem .85rem;
+                justify-content: center;
+                font-size: .95rem;
+                white-space: nowrap;
+            }
+        }
+
         @media (prefers-reduced-motion: reduce) {
             *, *::before, *::after {
                 animation-duration: .01ms !important;
@@ -2161,7 +2364,7 @@
                         <div class="stat-ring"></div>
                         <span class="stat-emoji" aria-hidden="true">👨‍👩‍👧</span>
                         <div class="stat-number">
-                            <span class="count-num" data-target="100">100</span>
+                            <span class="count-num" data-target="150">150</span>
                             <span class="stat-plus">+</span>
                         </div>
                         <div class="stat-label">Happy Parents</div>
@@ -2173,7 +2376,7 @@
                         <div class="stat-ring"></div>
                         <span class="stat-emoji" aria-hidden="true">🎓</span>
                         <div class="stat-number">
-                            <span class="count-num" data-target="150">150</span>
+                            <span class="count-num" data-target="200">200</span>
                             <span class="stat-plus">+</span>
                         </div>
                         <div class="stat-label">Students Enrolled</div>
@@ -2185,7 +2388,7 @@
                         <div class="stat-ring"></div>
                         <span class="stat-emoji" aria-hidden="true">📋</span>
                         <div class="stat-number">
-                            <span class="count-num" data-target="200">200</span>
+                            <span class="count-num" data-target="250">250</span>
                             <span class="stat-plus">+</span>
                         </div>
                         <div class="stat-label">Assessments &amp; Consultations</div>
@@ -2197,7 +2400,7 @@
                         <div class="stat-ring"></div>
                         <span class="stat-emoji" aria-hidden="true">🎯</span>
                         <div class="stat-number">
-                            <span class="count-num" data-target="1000">1000</span>
+                            <span class="count-num" data-target="1500">1,500</span>
                             <span class="stat-plus">+</span>
                         </div>
                         <div class="stat-label">Activities Conducted</div>
